@@ -1,6 +1,6 @@
 # Hi, I'm Harshit Jaiswal 👋
 
-### Senior AI Product Manager | 7+ years shipping products people actually use
+### Senior AI Product Manager | 9+ years shipping products people actually use
 
 I take complex, ambiguous problems and turn them into products. Currently building **AutoApplyAI** — an AI agent that rewrites your resume for each job and applies on your behalf.
 
